@@ -16,7 +16,7 @@ const PORTFOLIO_DATA = {
     "location": "Sri Lanka",
     "github": "https://github.com/dcsangeeth",
     "linkedin": "https://linkedin.com/in/dcsangeeth",
-    "cv": "pdf/DC_Sangeeth_CV_Nov2026.pdf"
+    "cv": "pdf/Chalana_Sangeeth_CV.pdf"
   },
   "projects": [
     {
